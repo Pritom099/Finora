@@ -5,8 +5,8 @@ import AboutUs from "../pages/About/AboutUs";
 import Dashboard from "../pages/Dashboard/Dashboard";
 import Services from "../pages/Services/Services";
 import Contact from "../pages/Contact/Contact";
-import Signup from "../pages/Signup/Signup";
-import Signin from "../pages/Signin/Signin";
+import Signup from "../pages/Auth/Signup/Signup";
+import Signin from "../pages/Auth/Signin/Signin";
 
 export const router = createBrowserRouter([
     {
